@@ -1,5 +1,10 @@
-### Proposed by JAM
+### Done
 * A user can enter a URL, and the corresponding page will be scraped.
+
+### In Progress
+
+### To Do
+* A URL can be specified as a pattern and variables.
 * When a page is scraped, a copy is cached locally, along with the time that it was scraped.
 * When a page scrape is requested and there is a non-stale cached copy of the page, the cached copy will be returned.
 * When a page scrape is requested and there is a stale cached copy of the page, a fresh scrape will be performed and cached if successful. The stale copy will be retained if there is an error with the scrape.
@@ -9,3 +14,5 @@
 * A scraped page can be displayed as a normal web view (I'm not thinking of getting too fancy here; just putting the HTML into an iframe or something similar is plenty)
 * When a page scrape fails, an appropriate error is displayed.
 * If a scraped page contains a content type other than text/html, an error will be displayed.
+* There should be a GUI editor for defining patterns to locate data items on a scraped page.
+* Authentication, security, and user-specific data.
