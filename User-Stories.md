@@ -2,11 +2,12 @@
 * A user can enter a URL, and the corresponding page will be scraped.
 
 ### In Progress
+* When a page is scraped, a copy is cached locally, along with the time that it was scraped.
 
 ### To Do
 * A URL can be specified as a pattern and variables.
-* When a page is scraped, a copy is cached locally, along with the time that it was scraped.
 * When a page scrape is requested and there is a non-stale cached copy of the page, the cached copy will be returned.
+* Support https connections
 * When a page scrape is requested and there is a stale cached copy of the page, a fresh scrape will be performed and cached if successful. The stale copy will be retained if there is an error with the scrape.
 * The user shall be able to flush a cached page.
 * A scraped page can be displayed as raw HTML
