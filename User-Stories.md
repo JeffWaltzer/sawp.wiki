@@ -1,6 +1,7 @@
 ### Done
 * A user can enter a URL, and the corresponding page will be scraped.
 * Support https connections
+* A scraped page can be displayed as raw HTML
 
 ### In Progress
 * When a page is scraped, a copy is cached locally, along with the time that it was scraped.
@@ -10,7 +11,6 @@
 * When a page scrape is requested and there is a non-stale cached copy of the page, the cached copy will be returned.
 * When a page scrape is requested and there is a stale cached copy of the page, a fresh scrape will be performed and cached if successful. The stale copy will be retained if there is an error with the scrape.
 * The user shall be able to flush a cached page.
-* A scraped page can be displayed as raw HTML
 * A scraped page can be displayed as a hierarchical DOM
 * A scraped page can be displayed as a normal web view (I'm not thinking of getting too fancy here; just putting the HTML into an iframe or something similar is plenty)
 * When a page scrape fails, an appropriate error is displayed.
