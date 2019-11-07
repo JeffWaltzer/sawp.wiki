@@ -2,9 +2,10 @@
 * A user can enter a URL, and the corresponding page will be scraped.
 * Support https connections
 * A scraped page can be displayed as raw HTML
+* When a page is scraped, a copy is cached locally,
 
 ### In Progress
-* When a page is scraped, a copy is cached locally, along with the time that it was scraped.
+* Save the time when the page is cached.
 
 ### To Do
 * A URL can be specified as a pattern and variables.
