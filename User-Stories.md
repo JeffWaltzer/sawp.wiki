@@ -2,10 +2,10 @@
 * A user can enter a URL, and the corresponding page will be scraped.
 * Support https connections
 * A scraped page can be displayed as raw HTML
-* When a page is scraped, a copy is cached locally,
+* Save the time when the page is cached.
 
 ### In Progress
-* Save the time when the page is cached.
+* When a page is scraped, a copy is cached locally,
 
 ### To Do
 * A URL can be specified as a pattern and variables.
@@ -18,3 +18,6 @@
 * If a scraped page contains a content type other than text/html, an error will be displayed.
 * There should be a GUI editor for defining patterns to locate data items on a scraped page.
 * Authentication, security, and user-specific data.
+* Respect HTTP expiration header.
+
+
