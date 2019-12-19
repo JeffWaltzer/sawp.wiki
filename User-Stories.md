@@ -5,15 +5,14 @@
 * Save the time when the page is cached.
 * When a page is scraped, a copy is cached locally
 * Refactoring: Unify time and page caches
+* When a page scrape is requested and there is a non-stale cached copy of the page, the cached copy will be returned.
 
 ### In Progress
-
+* Fetch a datum specified by url and xpath
 
 ### To Do
 * A URL can be specified as a pattern and variables.
-* When a page scrape is requested and there is a non-stale cached copy of the page, the cached copy will be returned.
 * When a page scrape is requested and there is a stale cached copy of the page, a fresh scrape will be performed and cached if successful. The stale copy will be retained if there is an error with the scrape.
-* The user shall be able to flush a cached page.
 * A scraped page can be displayed as a hierarchical DOM
 * A scraped page can be displayed as a normal web view (I'm not thinking of getting too fancy here; just putting the HTML into an iframe or something similar is plenty)
 * When a page scrape fails, an appropriate error is displayed.
@@ -21,5 +20,4 @@
 * There should be a GUI editor for defining patterns to locate data items on a scraped page.
 * Authentication, security, and user-specific data.
 * Respect HTTP expiration header.
-
-
+* The user shall be able to flush a cached page.
