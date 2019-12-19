@@ -11,6 +11,8 @@
 * Fetch a datum specified by url and xpath
 
 ### To Do
+* User can select from a list of url/xpath pairs for data (as opposed to typing them in).
+* REST API
 * A URL can be specified as a pattern and variables.
 * When a page scrape is requested and there is a stale cached copy of the page, a fresh scrape will be performed and cached if successful. The stale copy will be retained if there is an error with the scrape.
 * A scraped page can be displayed as a hierarchical DOM
