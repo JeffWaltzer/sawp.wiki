@@ -3,9 +3,10 @@
 * Support https connections
 * A scraped page can be displayed as raw HTML
 * Save the time when the page is cached.
+* When a page is scraped, a copy is cached locally
 
 ### In Progress
-* When a page is scraped, a copy is cached locally,
+* Refactoring: Unify time and page caches
 
 ### To Do
 * A URL can be specified as a pattern and variables.
