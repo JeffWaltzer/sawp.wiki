@@ -23,3 +23,4 @@
 * Authentication, security, and user-specific data.
 * Respect HTTP expiration header.
 * The user shall be able to flush a cached page.
+* Persistence of defined data fetches
