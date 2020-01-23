@@ -9,9 +9,9 @@
 * Fetch a datum specified by url and xpath
 
 ### In Progress
+* Select part of an element using a regex.
 
 ### To Do
-* Select part of an element using a regex.
 * Parse JSON data.
 * User can select from a list of url/xpath pairs for data (as opposed to typing them in).
 * REST API
