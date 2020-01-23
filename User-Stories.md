@@ -11,6 +11,8 @@
 ### In Progress
 
 ### To Do
+* Select part of an element using a regex.
+* Parse JSON data.
 * User can select from a list of url/xpath pairs for data (as opposed to typing them in).
 * REST API
 * A URL can be specified as a pattern and variables.
