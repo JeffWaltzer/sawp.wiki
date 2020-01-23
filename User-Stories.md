@@ -5,10 +5,10 @@
 * Save the time when the page is cached.
 * When a page is scraped, a copy is cached locally
 * Refactoring: Unify time and page caches
-* When a page scrape is requested and there is a non-stale cached copy of the page, the cached copy will be returned.
+* When a page scrape is requested and there is a non-stale cached copy of the page, the cached copy will be * returned.
+* Fetch a datum specified by url and xpath
 
 ### In Progress
-* Fetch a datum specified by url and xpath
 
 ### To Do
 * User can select from a list of url/xpath pairs for data (as opposed to typing them in).
