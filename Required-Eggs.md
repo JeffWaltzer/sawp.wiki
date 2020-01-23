@@ -2,3 +2,5 @@
 * html-parser
 * awful
 * missbehave
+* vector-lib
+* json
