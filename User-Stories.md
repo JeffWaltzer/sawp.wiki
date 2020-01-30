@@ -7,12 +7,12 @@
 * Refactoring: Unify time and page caches
 * When a page scrape is requested and there is a non-stale cached copy of the page, the cached copy will be * returned.
 * Fetch a datum specified by url and xpath
-
-### In Progress
 * Select part of an element using a regex.
 
-### To Do
+### In Progress
 * Parse JSON data.
+
+### To Do
 * User can select from a list of url/xpath pairs for data (as opposed to typing them in).
 * REST API
 * A URL can be specified as a pattern and variables.
