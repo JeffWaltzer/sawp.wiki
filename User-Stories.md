@@ -11,7 +11,7 @@
 * There should be a GUI editor for defining patterns to locate data items on a scraped page.
 
 ### In Progress
-* Extract data from json (add UI and clean up tests)
+* Extract data from json (Add UI and clean up tests. Avoid multiple JSON parses.)
 
 ### To Do
 * GUI should handle data not found gracefully
@@ -28,3 +28,4 @@
 * Respect HTTP expiration header.
 * The user shall be able to flush a cached page.
 * Persistence of defined data fetches
+* Output data as CSV
