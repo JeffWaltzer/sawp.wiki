@@ -16,7 +16,7 @@
 ### To Do
 * GUI should handle data not found gracefully
 * User can select from a list of url/xpath pairs for data (as opposed to typing them in).
-* REST API
+* REST API (return multiple values)
 * A URL can be specified as a pattern and variables.
 * When a page scrape is requested and there is a stale cached copy of the page, a fresh scrape will be performed and cached if successful. The stale copy will be retained if there is an error with the scrape.
 * A scraped page can be displayed as a hierarchical DOM
@@ -29,3 +29,4 @@
 * The user shall be able to flush a cached page.
 * Persistence of defined data fetches
 * Output data as CSV
+* Allow mutliple values per call
