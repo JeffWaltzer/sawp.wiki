@@ -8,6 +8,7 @@
 * When a page scrape is requested and there is a non-stale cached copy of the page, the cached copy will be * returned.
 * Fetch a datum specified by url and xpath
 * Select part of an element using a regex.
+* There should be a GUI editor for defining patterns to locate data items on a scraped page.
 
 ### In Progress
 * Extract data from json (add UI and clean up tests)
@@ -21,7 +22,7 @@
 * A scraped page can be displayed as a normal web view (I'm not thinking of getting too fancy here; just putting the HTML into an iframe or something similar is plenty)
 * When a page scrape fails, an appropriate error is displayed.
 * If a scraped page contains a content type other than text/html, an error will be displayed.
-* There should be a GUI editor for defining patterns to locate data items on a scraped page.
+* Add arbitrary extractions in arbitrary order to the GUI
 * Authentication, security, and user-specific data.
 * Respect HTTP expiration header.
 * The user shall be able to flush a cached page.
