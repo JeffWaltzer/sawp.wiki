@@ -14,6 +14,7 @@
 * Extract data from json (add UI and clean up tests)
 
 ### To Do
+* GUI should handle data not found gracefully
 * User can select from a list of url/xpath pairs for data (as opposed to typing them in).
 * REST API
 * A URL can be specified as a pattern and variables.
