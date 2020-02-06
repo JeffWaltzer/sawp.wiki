@@ -10,7 +10,7 @@
 * Select part of an element using a regex.
 
 ### In Progress
-* Extract data from json
+* Extract data from json (add UI and clean up tests)
 
 ### To Do
 * User can select from a list of url/xpath pairs for data (as opposed to typing them in).
