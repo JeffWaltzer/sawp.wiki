@@ -12,6 +12,7 @@
 * Extract data from json (Add UI and clean up tests. Avoid multiple JSON parses.)
 
 ### In Progress
+* UI for queries (select and execute a query)
 
 ### To Do
 * GUI should handle data not found gracefully
@@ -31,5 +32,4 @@
 * Output data as CSV
 * Allow multiple values per call
 * UI for queries (get rid of fixed url -> xpath -> regex -> JSON sequence)
-* UI for queries (select and execute a query)
 * Persistence of queries.
