@@ -30,3 +30,5 @@
 * Persistence of defined data fetches
 * Output data as CSV
 * Allow mutliple values per call
+* Dynamic UI (get rid of fixed url -> xpath -> regex -> JSON sequence)
+* Dynamic UI (allow multiple JSON indices)
