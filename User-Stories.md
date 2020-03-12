@@ -9,9 +9,9 @@
 * Fetch a datum specified by url and xpath
 * Select part of an element using a regex.
 * There should be a GUI editor for defining patterns to locate data items on a scraped page.
+* Extract data from json (Add UI and clean up tests. Avoid multiple JSON parses.)
 
 ### In Progress
-* Extract data from json (Add UI and clean up tests. Avoid multiple JSON parses.)
 
 ### To Do
 * GUI should handle data not found gracefully
