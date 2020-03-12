@@ -29,6 +29,7 @@
 * The user shall be able to flush a cached page.
 * Persistence of defined data fetches
 * Output data as CSV
-* Allow mutliple values per call
-* Dynamic UI (get rid of fixed url -> xpath -> regex -> JSON sequence)
-* Dynamic UI (allow multiple JSON indices)
+* Allow multiple values per call
+* UI for queries (get rid of fixed url -> xpath -> regex -> JSON sequence)
+* UI for queries (select and execute a query)
+* Persistence of queries.
