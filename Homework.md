@@ -1,4 +1,3 @@
 # John
 * Document required eggs
-* figure out why $ stub is behaving badly.
-* Investigate path parameters in spiffy/awful
+* Investigate awful routing table (maybe create (have-route) spec matcher)
